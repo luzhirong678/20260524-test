@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 游戏开始界面 -->
+        <div id="start-screen" class="screen active">
+            <h1 class="game-title">贪吃蛇</h1>
+            <p class="game-subtitle">使用方向键控制蛇的移动</p>
+            <button id="start-btn" class="btn">开始游戏</button>
+            <div class="high-score-display">
+                <span>历史最高分：</span>
+                <span id="high-score-start">0</span>
+            </div>
+        </div>
+
+        <!-- 游戏进行界面 -->
+        <div id="game-screen" class="screen">
+            <div class="score-board">
+                <div class="score-item">
+                    <span>当前分数：</span>
+                    <span id="current-score">0</span>
+                </div>
+                <div class="score-item">
+                    <span>最高分：</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+            <canvas id="game-canvas"></canvas>
+            <div class="controls-hint">
+                <span>使用 ↑ ↓ ← → 方向键控制</span>
+            </div>
+        </div>
+
+        <!-- 游戏结束界面 -->
+        <div id="game-over-screen" class="screen">
+            <h2 class="game-over-title">游戏结束</h2>
+            <div class="final-scores">
+                <div class="final-score-item">
+                    <span>本次得分：</span>
+                    <span id="final-score">0</span>
+                </div>
+                <div class="final-score-item">
+                    <span>历史最高分：</span>
+                    <span id="final-high-score">0</span>
+                </div>
+            </div>
+            <button id="restart-btn" class="btn">重新开始</button>
+            <button id="back-btn" class="btn btn-secondary">返回首页</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
